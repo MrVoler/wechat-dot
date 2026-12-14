@@ -16,11 +16,11 @@ For example, send a file from a linked private chat. The assistant should reply 
 | Apply the same rules to an existing assistant | Install the **Skill**, then check the host’s tools, event subscriptions, permissions and delivery states. |
 | Build an adapter for another host | Read the [adapter contract in Chinese](skills/wechat-agent-bridge/references/agent-adapter.md). Keep only one consumer responsible for a given event. |
 
-## Download Skill 1.0.2
+## Download Skill 1.0.3
 
-[ZIP](https://github.com/MrVoler/wechat-dot/releases/download/v1.0.2/wechat-agent-bridge-1.0.2.zip) · [SHA-256](https://github.com/MrVoler/wechat-dot/releases/download/v1.0.2/wechat-agent-bridge-1.0.2.zip.sha256) · [Release notes](CHANGELOG.md)
+[ZIP](https://github.com/MrVoler/wechat-dot/releases/download/v1.0.3/wechat-agent-bridge-1.0.3.zip) · [SHA-256](https://github.com/MrVoler/wechat-dot/releases/download/v1.0.3/wechat-agent-bridge-1.0.3.zip.sha256) · [Release notes](CHANGELOG.md)
 
-Review the [original Chinese instructions](skills/wechat-agent-bridge/SKILL.md). The archive contains two Markdown files and a license. It does **not** grant access, perform WeChat login, generate QR codes, register an MCP connection, or include any private installation links or credentials.
+Review the [original Chinese instructions](skills/wechat-agent-bridge/SKILL.md). The archive includes the rules, adapter contract, license, [interface metadata](skills/wechat-agent-bridge/agents/openai.yaml) and two versions of the project icon. Compatible clients can display the WeChat Dot icon. It does **not** grant access, perform WeChat login, generate QR codes, register an MCP connection, or include any private installation links or credentials.
 
 For a Codex project, put the extracted `wechat-agent-bridge/` directory under `.agents/skills/` and check `/skills`. Skip this if the plugin already provides this Skill. [Installation and a read-only check →](docs/install.en.md)
 
@@ -37,6 +37,6 @@ This preference does not disable replies or independent approval reminders. Last
 
 ## Project scope
 
-An independent project, not an official product of WeChat or OpenAI. The repository contains the Skill, documentation and packaging utility, not a private bridge implementation. See [privacy](docs/privacy.en.md) and the [reproducible release process](docs/releasing.md).
+An independent project, not an official product of WeChat or OpenAI. The repository contains the Skill, display assets, documentation and packaging utility, not a private bridge implementation. See [privacy](docs/privacy.en.md) and the [reproducible release process](docs/releasing.md).
 
 The Skill, docs and packaging script use the [MIT License](LICENSE). The icon is for project display only and is not under MIT. Third-party marks, the private plugin and the bridge service are excluded.

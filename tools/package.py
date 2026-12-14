@@ -11,11 +11,14 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 NAME = "wechat-agent-bridge"
 VERSION = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
-# Pin the two audited, installed v1.0.2 files. Review and update these for a
-# new release. An unrelated file in the directory is never implicitly packed.
+# The rules and adapter contract are byte-identical to v1.0.2. Pin the local
+# interface metadata and both display assets too. Never package by glob.
 PINS = {
     "SKILL.md": "33b7691eb9886ef4e566635d4de16574b9c9eb0ba61f9f7356fc6c61cb4a5073",
     "references/agent-adapter.md": "22e36daab450660fca353c56157e76232b149a75b4464503683c91666ca18fe2",
+    "agents/openai.yaml": "813ed708e964af9e781a6afe9f0a64a6ee15a240723442eb1da7057dcf414e51",
+    "assets/icon.svg": "45127273cb0a6184b09b90185559c819518f2ee670448a73d7da10f7f980142d",
+    "assets/icon-512.png": "8f50ba92d21b060d0592e76f9ac270198cde6b3645a93c05c2e4e3247dc5a3f2",
 }
 
 def digest(data):
@@ -35,6 +38,9 @@ def sources():
     body = data[NAME + "/SKILL.md"].decode("utf-8")
     if not body.startswith("---\nname: " + NAME + "\ndescription:") or "(references/agent-adapter.md)" not in body:
         raise ValueError("Skill metadata or reference path missing")
+    large = ROOT / "assets" / "icon-512.png"
+    if large.resolve() != large or large.read_bytes() != data[NAME + "/assets/icon-512.png"]:
+        raise ValueError("Repository and Skill icons differ")
     license_path = ROOT / "LICENSE"
     license_data = license_path.read_bytes()
     if license_path.is_symlink() or digest(license_data) != "9f5ffc434c39aa3164152118c3a19a2d15388a404953be2f02ec94b1c9c310b2":

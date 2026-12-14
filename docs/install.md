@@ -15,21 +15,26 @@
 
 ## 只安装 Skill
 
-下载 [1.0.2 的 Skill ZIP 和同名校验文件](https://github.com/MrVoler/wechat-dot/releases/tag/v1.0.2)，不要把 GitHub 自动生成的整个仓库源码压缩包当作 Skill。先阅读[规则](../skills/wechat-agent-bridge/SKILL.md)和[适配契约](../skills/wechat-agent-bridge/references/agent-adapter.md)。
+下载 [1.0.3 的 Skill ZIP 和同名校验文件](https://github.com/MrVoler/wechat-dot/releases/tag/v1.0.3)，不要把 GitHub 自动生成的整个仓库源码压缩包当作 Skill。先阅读[规则](../skills/wechat-agent-bridge/SKILL.md)和[适配契约](../skills/wechat-agent-bridge/references/agent-adapter.md)。
 
 在 macOS 或 Linux 上，从下载目录执行：
 
 ```sh
-shasum -a 256 -c wechat-agent-bridge-1.0.2.zip.sha256
-unzip -l wechat-agent-bridge-1.0.2.zip
+shasum -a 256 -c wechat-agent-bridge-1.0.3.zip.sha256
+unzip -l wechat-agent-bridge-1.0.3.zip
 ```
 
-只有以下三个文件，目录名不能丢：
+完整保留这六个文件及原有目录，单独复制 `SKILL.md` 不会带上头像：
 
 ```text
 wechat-agent-bridge/
 ├── LICENSE
 ├── SKILL.md
+├── agents/
+│   └── openai.yaml
+├── assets/
+│   ├── icon.svg
+│   └── icon-512.png
 └── references/
     └── agent-adapter.md
 ```
@@ -38,10 +43,14 @@ wechat-agent-bridge/
 
 ```sh
 mkdir -p .agents/skills
-unzip -n wechat-agent-bridge-1.0.2.zip -d .agents/skills
+unzip -n wechat-agent-bridge-1.0.3.zip -d .agents/skills
 ```
 
 运行 `/skills` 查看，必要时重新打开宿主。其他平台按自身文档选择文件夹或 ZIP 导入；没有本地 Skill 入口时，不要将文件上传至陌生服务。参考 [Agent Skills 目录规范](https://agentskills.io/specification)和 [OpenAI 的 Skill 指南](https://learn.chatgpt.com/docs/build-skills)。
+
+如果已经装了独立版 1.0.2，可先在空目录解压并核对旧版文件未改动，再把新增的 `agents/` 和 `assets/` 放入原 Skill 目录。不要覆盖自己的同名文件，也不要改插件安装目录。
+
+支持 [OpenAI 界面元数据](https://learn.chatgpt.com/docs/build-skills#optional-metadata)的客户端可显示「微信 Dot」及本地图标。其他宿主可能只显示规则名称。这不会改变你的微信头像或已安装插件。
 
 ## 不发消息的检查
 

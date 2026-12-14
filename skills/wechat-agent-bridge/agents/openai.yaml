@@ -1,0 +1,5 @@
+interface:
+  display_name: "微信 Dot"
+  short_description: "让已接入微信的助理原路回复、发送审批提醒和任务完成通知"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon-512.png"

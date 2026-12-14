@@ -1,5 +1,16 @@
 # 版本记录 · Release notes
 
+## 1.0.3
+
+- 在 `agents/openai.yaml` 配置「微信 Dot」头像，供支持该界面的客户端显示。图标随包提供，仅用于项目展示，不适用 MIT 许可。
+- 规则、适配契约和许可证与 1.0.2 逐字节一致。此版本不添加工具、权限或连接。
+
+Compatible clients can now display the WeChat Dot icon using local SVG and PNG assets. The icons are for project display only and are not licensed under MIT. The rules, adapter contract and license are unchanged from 1.0.2. No tools, permissions or connections were added.
+
+**Download:** `wechat-agent-bridge-1.0.3.zip` · 138,784 bytes
+
+**SHA-256:** `6f0c96dc2ee1f2753009e308a329da2956dae708debb1e3945e23b5f0f85f780`
+
 ## 1.0.2
 
 - 为已获授权的用户定义完成通知，默认开启，允许单次覆盖或按宿主支持保存个人偏好。

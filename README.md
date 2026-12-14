@@ -16,11 +16,11 @@
 | 让已有工具的 Agent 遵守同样的回复和提醒规则 | 下载 **Skill**，按宿主方式安装，并核对工具、事件、权限和送达状态。 |
 | 给其他 Agent 开发适配器 | 阅读[适配契约](skills/wechat-agent-bridge/references/agent-adapter.md)，按宿主能力实现；不要让两个 Agent 同时消费同一消息。 |
 
-## 下载 Skill 1.0.2
+## 下载 Skill 1.0.3
 
-[下载 ZIP](https://github.com/MrVoler/wechat-dot/releases/download/v1.0.2/wechat-agent-bridge-1.0.2.zip) · [SHA-256](https://github.com/MrVoler/wechat-dot/releases/download/v1.0.2/wechat-agent-bridge-1.0.2.zip.sha256) · [版本记录](CHANGELOG.md)
+[下载 ZIP](https://github.com/MrVoler/wechat-dot/releases/download/v1.0.3/wechat-agent-bridge-1.0.3.zip) · [SHA-256](https://github.com/MrVoler/wechat-dot/releases/download/v1.0.3/wechat-agent-bridge-1.0.3.zip.sha256) · [版本记录](CHANGELOG.md)
 
-下载后先阅读 [SKILL.md](skills/wechat-agent-bridge/SKILL.md)。ZIP 中只有规则、适配契约和许可证，**没有微信登录、二维码服务、MCP 连接、私有安装地址或密钥**。未接入微信的环境可以阅读和核对规则，但不能仅凭此包收发消息。
+下载后先阅读 [SKILL.md](skills/wechat-agent-bridge/SKILL.md)。ZIP 包含规则、适配契约、许可证、[界面配置](skills/wechat-agent-bridge/agents/openai.yaml)和两份图标。支持该配置的客户端可显示「微信 Dot」头像。本包**没有微信登录、二维码服务、MCP 连接、私有安装地址或密钥**。未接入微信的环境可以阅读和核对规则，但不能仅凭此包收发消息。
 
 在支持项目级 Skill 的 Codex 中，将解压后的 `wechat-agent-bridge/` 放到仓库的 `.agents/skills/`，再用 `/skills` 查看。已通过插件加载同名 Skill 时不要重复安装。[详细步骤与无发送自检 →](docs/install.md)
 
@@ -37,6 +37,6 @@
 
 ## 给维护者
 
-这是独立项目，不是微信或 OpenAI 的官方产品。仓库仅提供可移植规则、文档和打包工具，不包含私有服务实现。请先阅读[隐私边界](docs/privacy.md)和[可复现打包流程](docs/releasing.md)。
+这是独立项目，不是微信或 OpenAI 的官方产品。仓库提供可移植规则、显示资源、文档和打包工具，不包含私有服务实现。请先阅读[隐私边界](docs/privacy.md)和[可复现打包流程](docs/releasing.md)。
 
 规则、文档和打包工具按 [MIT](LICENSE) 许可发布。项目图标仅用于展示，不适用 MIT；第三方商标、私有插件和桥接服务不在许可范围内。

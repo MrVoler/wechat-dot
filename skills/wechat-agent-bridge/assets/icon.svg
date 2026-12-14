@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="mark-title">
+<title id="mark-title">微信 Dot</title>
+<defs>
+<path id="puff" d="M2-88C-27-113-73-99-79-58Q-80-52-85-50C-116-37-124 10-94 33Q-90 36-90 42C-92 76-57 102-25 92Q-20 90-15 94C13 113 53 104 65 72Q67 67 72 66C108 59 123 19 98-13Q95-17 96-22C104-67 59-104 12-87Q7-85 2-88Z"/>
+<path id="bubble" d="M1-94C-58-95-106-55-106-1C-106 25-93 48-73 65C-69 68-69 73-70 78L-77 103C-80 111-75 115-68 112L-30 91Q-26 89-17 91C48 100 106 57 106-1C106-55 64-93 1-94Z"/>
+<clipPath id="clipping-cloud"><use href="#puff"/></clipPath>
+<clipPath id="clipping-bubble"><use href="#bubble"/></clipPath>
+<radialGradient id="jade" cx=".15" cy=".04" r="1.23"><stop stop-color="#118467"/><stop offset=".32" stop-color="#056752"/><stop offset=".72" stop-color="#024C42"/><stop offset="1" stop-color="#043B37"/></radialGradient>
+<radialGradient id="ambient"><stop stop-color="#85ECC0" stop-opacity=".22"/><stop offset="1" stop-color="#85ECC0" stop-opacity="0"/></radialGradient>
+<radialGradient id="underside"><stop stop-color="#128969" stop-opacity=".58"/><stop offset="1" stop-color="#128969" stop-opacity="0"/></radialGradient>
+<radialGradient id="jade-chat" cx=".31" cy=".14" r=".87"><stop stop-color="#79FBA5"/><stop offset=".2" stop-color="#3BE97C"/><stop offset=".5" stop-color="#18CE6C"/><stop offset=".8" stop-color="#07B95D"/><stop offset="1" stop-color="#05A65B"/></radialGradient>
+<radialGradient id="jade-edge" cx=".36" cy=".23" r=".81"><stop stop-color="#D7FFE6"/><stop offset=".44" stop-color="#8CF5B4"/><stop offset=".72" stop-color="#0CA65D"/><stop offset="1" stop-color="#038656"/></radialGradient>
+<radialGradient id="snow" cx=".4" cy=".25" r=".78"><stop stop-color="#FFF"/><stop offset=".43" stop-color="#F8FAFF"/><stop offset=".73" stop-color="#EEF3FD"/><stop offset=".94" stop-color="#DAE4F5"/><stop offset="1" stop-color="#CBD9F0"/></radialGradient>
+<radialGradient id="snow-edge" cx=".38" cy=".2" r=".8"><stop stop-color="#FFF"/><stop offset=".47" stop-color="#FFF"/><stop offset=".77" stop-color="#BECFE1"/><stop offset=".94" stop-color="#A8BFDB"/><stop offset="1" stop-color="#DDEBFC"/></radialGradient>
+<radialGradient id="porcelain" cx=".31" cy=".22" r=".87"><stop stop-color="#FFF"/><stop offset=".68" stop-color="#FCFFFD"/><stop offset="1" stop-color="#E2F8EF"/></radialGradient>
+<radialGradient id="charcoal" cx=".29" cy=".2" r=".8"><stop stop-color="#313849"/><stop offset=".47" stop-color="#151C2B"/><stop offset="1" stop-color="#090F18"/></radialGradient>
+<radialGradient id="sky"><stop stop-color="#FFF"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="bounce"><stop stop-color="#81FAC2"/><stop offset="1" stop-color="#B6F5D7" stop-opacity="0"/></radialGradient>
+<filter id="blur4" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="blur6" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="blur12" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="12"/></filter>
+<filter id="blur16" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="16"/></filter>
+<g id="ivory-eye">
+<ellipse cy="2" rx="16.8" ry="18.5" fill="#006438" opacity=".36" filter="url(#blur4)"/>
+<ellipse rx="14.3" ry="17.4" fill="url(#porcelain)"/>
+</g>
+<g id="dark-eye">
+<ellipse cy="1.6" rx="14.7" ry="19.5" fill="#6F89AB" opacity=".20" filter="url(#blur4)"/>
+<ellipse rx="12.4" ry="18.7" fill="url(#charcoal)"/>
+<ellipse cx="-3" cy="-9" rx="5.1" ry="5.5" fill="url(#sky)" opacity=".24"/>
+</g>
+</defs>
+<rect width="1024" height="1024" fill="url(#jade)"/>
+<ellipse cx="187" cy="107" rx="739" ry="576" fill="url(#ambient)"/>
+<ellipse cx="569" cy="1113" rx="764" ry="412" fill="url(#underside)" opacity=".65"/>
+<g id="wechat" transform="translate(373 367) rotate(-5) scale(2.54)">
+<use href="#bubble" fill="#023E31" filter="url(#blur16)" opacity=".31" y="16"/>
+<use href="#bubble" fill="#003B30" filter="url(#blur6)" opacity=".25" y="6"/>
+<use href="#bubble" fill="url(#jade-chat)"/>
+<g clip-path="url(#clipping-bubble)">
+<use href="#bubble" fill="none" stroke="url(#jade-edge)" stroke-width="21" filter="url(#blur12)" opacity=".87"/>
+<use href="#bubble" fill="none" stroke="url(#jade-edge)" stroke-width="7" filter="url(#blur4)" opacity=".57"/>
+<path d="M-102-21C-92-78-10-115 57-78" stroke="#E9FFF4" stroke-width="6" stroke-linecap="round" fill="none" opacity=".46" filter="url(#blur4)"/>
+<ellipse cx="-56" cy="-62" rx="32" ry="12" fill="url(#sky)" opacity=".52" transform="rotate(-34 -56 -62)"/>
+<ellipse cx="-43" cy="-67" rx="59" ry="41" fill="url(#sky)" opacity=".2" transform="rotate(-27 -43 -67)"/>
+<path d="M-72 58Q-41 80-20 84Q-46 80-65 95Z" fill="#008548" opacity=".22" filter="url(#blur6)"/>
+<path d="M-76 109L-66 71" fill="none" stroke="#ACFFDC" stroke-width="7" stroke-linecap="round" opacity=".57" filter="url(#blur6)"/>
+<path d="M-109 24C-76 60-64 73-18 84C29 95 60 79 85 47" fill="none" stroke="#7CFFB4" stroke-width="9" opacity=".3" filter="url(#blur6)"/>
+</g>
+<use href="#ivory-eye" x="-34" y="-13"/>
+<use href="#ivory-eye" x="19" y="-13"/>
+</g>
+<g id="dot" transform="translate(649 622) rotate(4) scale(2.55)">
+<use href="#puff" y="15" x="1" filter="url(#blur16)" fill="#06392F" opacity=".32"/>
+<use href="#puff" y="5" x="-2" filter="url(#blur6)" fill="#00352F" opacity=".25"/>
+<use href="#puff" fill="url(#snow)"/>
+<g clip-path="url(#clipping-cloud)">
+<use href="#puff" stroke="url(#snow-edge)" stroke-width="24" fill="none" filter="url(#blur12)" opacity=".9"/>
+<use href="#puff" stroke="url(#snow-edge)" stroke-width="7" fill="none" filter="url(#blur4)" opacity=".53"/>
+<ellipse cx="-34" cy="-59" rx="49" ry="54" fill="url(#sky)"/>
+<ellipse cx="42" cy="-44" rx="48" ry="55" fill="url(#sky)" opacity=".82"/>
+<ellipse cx="-72" cy="-7" rx="43" ry="45" fill="url(#sky)" opacity=".86"/>
+<ellipse cx="67" cy="22" rx="40" ry="46" fill="url(#sky)" opacity=".69"/>
+<ellipse cx="-48" cy="50" rx="41" ry="45" fill="url(#sky)" opacity=".51"/>
+<ellipse cx="20" cy="59" rx="44" ry="43" fill="url(#sky)" opacity=".58"/>
+<ellipse cx="-110" cy="15" rx="46" ry="83" fill="url(#bounce)" opacity=".29"/>
+<path d="M-107 20Q-96 32-93 45C-90 83-54 100-28 91Q-20 89-12 97C25 115 56 87 64 75Q66 69 73 67Q107 61 110 29" stroke="#F5F8FF" stroke-width="6" fill="none" filter="url(#blur4)" opacity=".46"/>
+<path d="M-111 24Q-94 37-76 36M-29 101Q-18 94-15 77M55 80Q68 69 61 56M111-23L82-12M5-98L7-77" fill="none" stroke="#94ABC9" stroke-width="11" opacity=".21" filter="url(#blur6)"/>
+</g>
+<use href="#dark-eye" x="-32" y="-5"/>
+<use href="#dark-eye" x="19" y="-5"/>
+</g></svg>
