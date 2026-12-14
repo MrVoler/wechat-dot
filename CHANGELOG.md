@@ -1,5 +1,10 @@
 # 版本记录 · Release notes
 
+## 1.0.4 (source update)
+
+- 微信通知与回复的链接使用简短 Markdown 标题，不重复附上长网址。
+- Use short Markdown links in WeChat notices and replies; do not repeat the raw URL.
+
 ## 1.0.3
 
 - 在 `agents/openai.yaml` 配置「微信 Dot」头像，供支持该界面的客户端显示。图标随包提供，仅用于项目展示，不适用 MIT 许可。

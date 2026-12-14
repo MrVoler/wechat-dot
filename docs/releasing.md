@@ -10,8 +10,8 @@ Run with Python 3.9+ from the repository root. No third-party dependencies or ne
 
 ```sh
 python3 tools/package.py
-python3 tools/package.py --check dist/wechat-agent-bridge-1.0.3.zip
-(cd dist && shasum -a 256 -c wechat-agent-bridge-1.0.3.zip.sha256)
+python3 tools/package.py --check dist/wechat-agent-bridge-1.0.4.zip
+(cd dist && shasum -a 256 -c wechat-agent-bridge-1.0.4.zip.sha256)
 ```
 
 输出只有 ZIP 和 SHA-256 校验文件。ZIP 使用固定时间戳、固定权限与排序，不携带系统元数据。目录中有多余文件、符号链接、内容摘要不一致或同名不同内容时，构建拒绝继续。

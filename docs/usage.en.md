@@ -28,7 +28,7 @@ Immediate messages should not wait for scheduled tasks. Changing a queued notice
 
 The setting is personal. If the host has no persistent memory, restate your preference in each session. Normal replies, approval reminders and existing schedules are separate.
 
-Include a private conversation link only when the host supplies a verified one. Otherwise describe the result without creating a public share link. Browser sign-in may be necessary. WeChat may not open another app directly.
+Include a private conversation link only when the host supplies a verified one. In WeChat, show it as a short Markdown label such as `[Open in Dot](verified HTTPS link)` without repeating the raw URL. Otherwise describe the result without creating a public share link. Browser sign-in may be necessary. WeChat may not open another app directly.
 
 ## For adapter developers
 

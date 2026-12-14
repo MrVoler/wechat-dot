@@ -11,10 +11,10 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 NAME = "wechat-agent-bridge"
 VERSION = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
-# The rules and adapter contract are byte-identical to v1.0.2. Pin the local
-# interface metadata and both display assets too. Never package by glob.
+# Pin the reviewed rules, adapter, interface metadata and display assets.
+# Never package by glob.
 PINS = {
-    "SKILL.md": "33b7691eb9886ef4e566635d4de16574b9c9eb0ba61f9f7356fc6c61cb4a5073",
+    "SKILL.md": "bc7fff8bbfc1a32788be38adcda9eede86861c3cbde089cb6e2e07708828b95f",
     "references/agent-adapter.md": "22e36daab450660fca353c56157e76232b149a75b4464503683c91666ca18fe2",
     "agents/openai.yaml": "813ed708e964af9e781a6afe9f0a64a6ee15a240723442eb1da7057dcf414e51",
     "assets/icon.svg": "45127273cb0a6184b09b90185559c819518f2ee670448a73d7da10f7f980142d",
