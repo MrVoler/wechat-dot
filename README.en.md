@@ -2,25 +2,27 @@
 
 # WeChat Dot
 
-Once connected, you can chat with your AI assistant, give it tasks, and get the results in the same private WeChat chat.
+**[Project website and demo](https://voler.me/skills/wechat-dot/)** · [中文](README.md)
 
-**[See it in action on the project website](https://voler.me/skills/wechat-dot/)** · [中文](README.md)
+## Overview
 
-## What can I do with it?
+Once connected, WeChat Dot lets you ask your AI assistant a question, give it a task, and get the result in the same private WeChat chat. You do not have to switch apps just to check what happened to a task.
 
-- **Ask in WeChat and get a reply in the same chat.** Ask a quick question or send meeting notes for your assistant to summarize. Whether you can send or receive files depends on your connection.
-- **Get a heads-up when the work is done.** If a task takes a while, your assistant can notify you in WeChat when it finishes. Completion notices are on by default and can be turned off separately.
-- **Know when something needs your approval.** Before updating an online document, for example, the assistant can point you to the app where you need to approve the change. The WeChat reminder itself does not approve anything.
+This repository publishes the WeChat Dot Skill. It tells an assistant how to reply, when to send a notification, and what to do when an action needs approval. The WeChat connection requires a separately authorized private plugin and an online bridge service. Installing the Skill alone does not sign you in, link your account, or let you exchange messages.
 
-## How do I start?
+## What it does
 
-**Already have access to the WeChat Dot plugin?** If you have not linked your account yet, follow the [connection guide](docs/install.en.md) to scan the QR code on your own trusted binding page. Once the connection is online, send “Reply only: Test received” in your linked WeChat chat. When one reply comes back in the same chat, you are ready to go.
+1. **Start a task in WeChat and get the result there.** After a meeting, send your notes and ask the assistant to list the action items, owners, and deadlines. Text replies go back to the same private chat. File support depends on your connection.
+2. **Notify you when the work is done.** For tasks that take some time, you can check the result in WeChat after the assistant finishes. Completion notices are on by default. You can turn them off without affecting normal replies.
+3. **Tell you when you need to approve something.** If updating a shared document requires approval, for example, the assistant tells you what needs approval and which app to return to. You still approve it in that app.
 
-**Just want to add these rules to an assistant you already use?** [Download the Skill 1.0.3 ZIP](https://github.com/MrVoler/wechat-dot/releases/download/v1.0.3/wechat-agent-bridge-1.0.3.zip) and follow the [installation guide](docs/install.en.md#installing-only-the-skill). Skip this step if your plugin already includes the Skill.
+## Getting started
 
-This repository publishes the Skill: instructions that tell an assistant how to reply and notify you. It **does not include the private plugin or bridge service**, and it cannot sign you in, link your WeChat account, or grant you access. The Skill alone cannot send or receive messages without an authorized WeChat connection.
+**If you already have access to the private plugin,** follow the [connection guide](docs/install.en.md) to link your account on your own trusted binding page. You do not need to scan again if you are already linked. Once the connection is online, send “Reply only: Test received” and check that the reply comes back in the same chat.
 
-## More information
+**If you only need the Skill,** [download the published 1.0.3 ZIP](https://github.com/MrVoler/wechat-dot/releases/download/v1.0.3/wechat-agent-bridge-1.0.3.zip) and follow the [installation guide](docs/install.en.md#installing-only-the-skill) for an assistant that supports Skills. Skip this step if your plugin already includes the Skill.
+
+## Further reading
 
 [Usage and troubleshooting](docs/usage.en.md) · [Privacy](docs/privacy.en.md) · [Release notes](CHANGELOG.md) · [Download checksum](https://github.com/MrVoler/wechat-dot/releases/download/v1.0.3/wechat-agent-bridge-1.0.3.zip.sha256) · [Connect another agent](docs/usage.en.md#for-adapter-developers) · [Packaging](docs/releasing.md)
 
