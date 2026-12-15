@@ -14,7 +14,7 @@ VERSION = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
 # Pin the reviewed rules, adapter, interface metadata and display assets.
 # Never package by glob.
 PINS = {
-    "SKILL.md": "bc7fff8bbfc1a32788be38adcda9eede86861c3cbde089cb6e2e07708828b95f",
+    "SKILL.md": "b0c965aafd2a42f5e6a847f0e632f0561016b1beda34273087dbfc9528d1256d",
     "references/agent-adapter.md": "22e36daab450660fca353c56157e76232b149a75b4464503683c91666ca18fe2",
     "agents/openai.yaml": "813ed708e964af9e781a6afe9f0a64a6ee15a240723442eb1da7057dcf414e51",
     "assets/icon.svg": "45127273cb0a6184b09b90185559c819518f2ee670448a73d7da10f7f980142d",
