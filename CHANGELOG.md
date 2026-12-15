@@ -1,5 +1,13 @@
 # 版本记录 · Release notes
 
+## 未发布 · Unreleased
+
+- 区分桥接排队、iLink 接口受理与手机端确认。仅含有效服务端消息 ID 的回执可证明接口受理；HTTP 成功或未知回执不能证明送达，也不应触发盲目重发。
+- 补充同优先级通知的公平领取和旧记录防重：避免到期旧租约反复占据队首，不清空历史，也不改变未到期的定时安排。
+- 明确跨 Agent 仅按授权分派和取回结果；不假设普通会话会自动派发或主动回写。
+
+The source now documents iLink acceptance versus handset delivery, safe handling of ambiguous sends, fair claiming without replaying old notices, and explicit cross-agent handoffs. The changes are source-only; existing release ZIPs are unchanged.
+
 ## 1.0.4 (source update)
 
 - 微信通知与回复的链接使用简短 Markdown 标题，不重复附上长网址。
@@ -30,4 +38,4 @@ This portable Skill defines opt-out completion notices for authorized users, han
 
 The Skill content is in Chinese. See the [English guide](docs/usage.en.md) or [中文说明](docs/usage.md).
 
-完整公开范围：Skill、适配契约、文档、打包脚本及许可证。图标仅限本项目展示，不随 ZIP 分发。插件连接与私有服务未公开。
+完整公开范围：Skill、适配契约、文档、打包脚本及许可证。随 1.0.3 ZIP 提供的两份图标仅限项目展示，不适用 MIT 许可。插件连接与私有服务未公开。
